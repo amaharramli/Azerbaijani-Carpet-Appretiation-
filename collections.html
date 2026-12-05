@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16130f">
+  <meta name="description" content="Explore the permanent collection of Azerbaijani carpets by regional school and era.">
+  <title>Permanent Collection | Azerbaijan Carpet Gallery</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="collections">
+  <header class="site-header">
+    <a class="brand" href="index.html#top" data-i18n-aria="brand.home" aria-label="Azerbaijan Carpet Gallery home"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name" data-i18n="brand.name">AZERBAIJAN<br><b>CARPET GALLERY</b></span></a>
+    <nav class="primary-nav" aria-label="Main navigation" data-i18n-aria="nav.label"><a href="index.html" data-nav="home" data-i18n="nav.home">Home</a><a href="collections.html" data-nav="collections" data-i18n="nav.collections">Collections</a><a href="schools.html" data-nav="schools" data-i18n="nav.schools">Carpet Schools</a><a href="about.html" data-nav="about" data-i18n="nav.about">About</a></nav>
+    <button class="language-toggle" type="button" aria-label="Switch language">AZ <span>/</span> EN</button>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow" data-i18n="collections.kicker">THE PERMANENT COLLECTION</p>
+      <h1 data-i18n="collections.title">Woven across<br><em>time and place.</em></h1>
+      <p data-i18n="collections.intro">Six remarkable works, each a record of the people and places that gave it life.</p>
+    </section>
+    <section class="section collection-browser">
+      <div class="filter-bar" aria-label="Collection filters" data-i18n-aria="collections.filters">
+        <div class="filter-group"><span class="filter-label" data-i18n="collections.schoolFilter">SCHOOL</span><div class="filter-options" id="school-filters" role="group" aria-label="Filter by school" data-i18n-aria="collections.filterSchool"></div></div>
+        <div class="filter-group"><span class="filter-label" data-i18n="collections.eraFilter">ERA</span><div class="filter-options" id="era-filters" role="group" aria-label="Filter by era" data-i18n-aria="collections.filterEra"></div></div>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="carpet-grid" id="collection-grid"></div>
+      <p class="empty-state" id="empty-state" hidden data-i18n="collections.empty">No carpets match these filters. Try another combination.</p>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+</body>
+</html>

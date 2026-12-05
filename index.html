@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16130f">
+  <meta name="description" content="Discover the artistry, history, and living traditions of Azerbaijani carpets at the Azerbaijan Carpet Gallery.">
+  <title>Azerbaijan Carpet Gallery | A living archive</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html#top" data-i18n-aria="brand.home" aria-label="Azerbaijan Carpet Gallery home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span class="brand-name" data-i18n="brand.name">AZERBAIJAN<br><b>CARPET GALLERY</b></span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation" data-i18n-aria="nav.label">
+      <a href="index.html" data-nav="home" data-i18n="nav.home">Home</a>
+      <a href="collections.html" data-nav="collections" data-i18n="nav.collections">Collections</a>
+      <a href="schools.html" data-nav="schools" data-i18n="nav.schools">Carpet Schools</a>
+      <a href="about.html" data-nav="about" data-i18n="nav.about">About</a>
+    </nav>
+    <button class="language-toggle" type="button" aria-label="Switch language">AZ <span>/</span> EN</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="home.kicker">A LIVING ARCHIVE · BAKU, AZERBAIJAN</p>
+        <h1 data-i18n="home.title">Threads that<br><em>hold a world.</em></h1>
+        <p class="hero-description" data-i18n="home.intro">A journey through the colors, symbols, and hands that have shaped Azerbaijani carpet culture for centuries.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="collections.html" data-i18n="home.explore">Explore the Collection <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="schools.html" data-i18n="home.discover">Discover Carpet Schools <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="archive-note">
+          <span class="note-rule"></span>
+          <span data-i18n="home.archive">A CURATORIAL ARCHIVE OF AZERBAIJAN'S WEAVING TRADITIONS</span>
+        </div>
+      </div>
+      <div class="hero-art-wrap">
+        <div class="spotlight" aria-hidden="true"></div>
+        <a class="hero-art-link" href="artwork.html?id=lampa-medallion" aria-label="View Lampa Medallion carpet" data-i18n-aria="home.heroLink">
+          <img class="hero-art" alt="Lampa Medallion carpet, woven in the Qarabağ tradition" data-i18n-alt="home.heroAlt">
+        </a>
+        <div class="art-caption"><span data-i18n="home.featured">FEATURED MASTERPIECE</span><b data-i18n="home.heroName">Lampa Medallion</b><span data-i18n="home.heroMeta">QARABAĞ · C. 1880</span></div>
+      </div>
+      <div class="hero-index" aria-hidden="true">01 <span>—</span> 06</div>
+    </section>
+
+    <section class="section section-schools" id="schools">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="home.schoolsKicker">ROOTED IN PLACE</p><h2 data-i18n="home.schoolsTitle">Seven schools.<br><em>One woven heritage.</em></h2></div>
+        <p class="section-intro" data-i18n="home.schoolsIntro">Each region speaks in its own visual language. Explore the distinct character woven into every school.</p>
+      </div>
+      <div class="school-grid" id="home-schools"></div>
+    </section>
+
+    <section class="section section-collection" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="home.collectionKicker">THE PERMANENT COLLECTION</p><h2 data-i18n="home.collectionTitle">Masterpieces<br><em>made to be kept.</em></h2></div>
+        <a class="text-link" href="collections.html" data-i18n="home.viewAll">View the collection <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="carpet-grid" id="home-carpets"></div>
+    </section>
+
+    <section class="heritage-banner">
+      <span class="eyebrow" data-i18n="home.bannerKicker">A CULTURE IN EVERY KNOT</span>
+      <p data-i18n="home.banner">A carpet is never only a carpet. It is a map of memory, place, and the hands that made it.</p>
+      <a class="text-link" href="about.html" data-i18n="home.ourStory">Read our story <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+</body>
+</html>
